@@ -1,16 +1,13 @@
-## Hi there 👋
+# Dickie Fotu
 
-<!--
-**coachfotu-lang/coachfotu-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **Fotu Automation LLC** in Florence, Arizona — building practical AI workflows, web apps, and mobile tools.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Pocket Front Desk** — Managed missed-call text-back and follow-up system for local trade businesses. Live site: [fotuautomation.com](https://fotuautomation.com) · [Product demo video](https://fotuautomation.com/assets/pocket-front-desk-product-demo.mp4) · [Interactive Shop Board demo](https://fotu-automation-demos.netlify.app/desert-ridge/)
+- **Mobile team app (private repo)** — Cross-platform iOS & Android app built with Expo, React Native, and Supabase for daily check-ins, position quizzes, and workout tracking.
+- **Multi-agent AI workflows** — Specialist assistant fleet handling research, drafting, ops checks, and daily planning with human-in-the-loop approval.
+
+## Links
+
+[fotuautomation.com](https://fotuautomation.com) · [X (@CoachFotu)](https://x.com/CoachFotu) · [LinkedIn](https://www.linkedin.com/in/dickie-f-851061214/)
